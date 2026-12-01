@@ -24,6 +24,12 @@
 | [invoice-extractor](https://derbaroser-eng.github.io/invoice-extractor/) | Extract fields from PDF invoices | EUR49 |
 | [prospect-research](https://derbaroser-eng.github.io/prospect-research/) | Automate prospect research for outbound sales | EUR49 |
 
+## Games
+
+| Game | Description | Where |
+|------|-------------|-------|
+| [NULL TIDE](https://derbaroser.itch.io/null-tide) | A 12-minute browser game where you play the tide, flood a tiny city, and get an eulogy written about you at the end | [Play free on itch.io](https://derbaroser.itch.io/null-tide) · [Source](https://github.com/derbaroser-eng/null-tide) |
+
 ## Free Tier + Name Your Price
 
 Every product has:
