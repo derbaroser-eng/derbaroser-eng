@@ -54,3 +54,13 @@ All products are live at **[derbaroser-eng.github.io/products](https://derbarose
 **Built with ❤️ by [derbaroser-eng](https://github.com/derbaroser-eng)**
 
 </div>
+
+---
+
+## Also from this desk
+
+**Agent Reliability Forensics** — a field guide to diagnosing silent failures in
+LLM workflows ([repo](https://github.com/derbaroser-eng/agent-reliability-forensics) ·
+[landing](https://derbaroser-eng.github.io/agent-reliability-forensics/)). Seven
+failure families, worked postmortems, a 30-minute triage runbook, and a
+stdlib-only watchdog. Free excerpt included.
